@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login SITTA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body" data-page="login">
+  <main class="auth-layout">
+    <section class="auth-hero">
+      <div>
+        <span class="brand-chip">SITTA UT</span>
+        <h1 style="text-align: center;">Aplikasi Pemesanan Bahan Ajar Universitas Terbuka</h1>
+      </div>
+
+      <div class="logo-wrap">
+        <img src="img/logo UT.png" alt="Logo Universitas Terbuka" class="hero-logo">
+      </div>
+    </section>
+
+    <section class="auth-card">
+      <div class="card-panel">
+        <span class="page-chip">Halaman Login</span>
+        <h1>Masuk ke Sistem SITTA</h1>
+        <p>Silakan login menggunakan email dan password.</p>
+
+        <form id="loginForm" class="form-grid">
+          <div class="field-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="contoh: admin@ut.ac.id" required>
+          </div>
+
+          <div class="field-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Masukkan password" required>
+          </div>
+
+          <div class="actions-row">
+            <button type="submit" class="btn btn-primary">Login</button>
+            <button type="button" class="btn btn-outline" data-open-modal="forgotModal">Lupa Password</button>
+            <button type="button" class="btn btn-outline" data-open-modal="registerModal">Daftar</button>
+          </div>
+
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="forgotModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2>Lupa Password</h2>
+          <p>Simulasi modal pemulihan akun untuk petugas UT-Daerah.</p>
+        </div>
+        <button type="button" class="icon-button" data-close-modal="forgotModal">x</button>
+      </div>
+      <div class="form-grid">
+        <div class="inline-note">Pada versi front-end ini, proses reset password belum terhubung ke back-end. Jadi masih sebatas modal, belum sebatas mukjizat.</div>
+        <div class="field-group">
+          <label for="forgotEmail">Email akun</label>
+          <input type="email" id="forgotEmail" placeholder="Masukkan email akun">
+        </div>
+        <button type="button" class="btn btn-primary" data-close-modal="forgotModal">Kirim Instruksi</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="registerModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2>Daftar Akun</h2>
+          <p>Form pendaftaran sederhana sebagai contoh interaksi modal box.</p>
+        </div>
+        <button type="button" class="icon-button" data-close-modal="registerModal">x</button>
+      </div>
+      <form class="form-grid">
+        <div class="field-group">
+          <label for="registerName">Nama lengkap</label>
+          <input type="text" id="registerName" placeholder="Masukkan nama lengkap">
+        </div>
+        <div class="field-group">
+          <label for="registerUnit">Unit UT</label>
+          <input type="text" id="registerUnit" placeholder="Contoh: UPBJJ Jakarta">
+        </div>
+        <div class="field-group">
+          <label for="registerEmail">Email</label>
+          <input type="email" id="registerEmail" placeholder="nama@ut.ac.id">
+        </div>
+        <button type="button" class="btn btn-primary" data-close-modal="registerModal">Simpan Data</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

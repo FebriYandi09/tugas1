@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard SITTA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard">
+  <div class="page-shell">
+    <aside class="sidebar">
+      <div>
+        <span class="brand-chip">SITTA UT</span>
+        <h2 id="userName" style="margin-bottom: 6px;">Petugas SITTA</h2>
+        <p id="userRole" class="muted" style="color: #c9d6f2;">Sistem distribusi bahan ajar UT</p>
+      </div>
+
+      <nav>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="tracking.html">Tracking Pengiriman</a>
+        <a href="stok.html">Informasi Bahan Ajar</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <section class="hero-banner">
+        <div class="content-header">
+          <span class="page-chip">Dashboard Menu</span>
+          <h1 id="greetingText">Selamat datang.</h1>
+        </div>
+        <div class="header-actions">
+          <a href="tracking.html" class="btn btn-primary">Cek Pengiriman</a>
+          <button type="button" id="logoutButton" class="btn btn-danger">Logout</button>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <span class="muted">Total Stok Bahan Ajar</span>
+          <div class="number" id="stockCount">0</div>
+        </article>
+        <article class="stat-card">
+          <span class="muted">Total Delivery Order</span>
+          <div class="number" id="orderCount">0</div>
+        </article>
+        <article class="stat-card">
+          <span class="muted">DO Terkirim</span>
+          <div class="number" id="deliveredCount">0</div>
+        </article>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <h1>Menu Utama</h1>
+          </div>
+        </div>
+
+        <div class="menu-grid" style="margin-top: 18px;">
+          <a class="nav-card" href="stok.html">
+            <span class="page-chip">Menu</span>
+            <h3>Informasi Bahan Ajar</h3>
+            <p>Lihat data stok bahan ajar.</p>
+          </a>
+          <a class="nav-card" href="tracking.html">
+            <span class="page-chip">Menu</span>
+            <h3>Tracking Pengiriman</h3>
+            <p>Cari data DO, status pengiriman, ekspedisi, tanggal kirim, dan total pembayaran.</p>
+          </a>
+          <a class="nav-card" href="#laporan-monitoring">
+            <span class="page-chip">Laporan</span>
+            <h3>Monitoring Progress DO Bahan Ajar</h3>
+            <p>Tabel monitoring progres pengiriman untuk setiap delivery order.</p>
+          </a>
+          <a class="nav-card" href="#laporan-rekap">
+            <span class="page-chip">Laporan</span>
+            <h3>Rekap Bahan Ajar</h3>
+            <p>Ringkasan bahan ajar berdasarkan kode barang, jenis, edisi, dan stok.</p>
+          </a>
+          <a class="nav-card" href="#histori-transaksi">
+            <span class="page-chip">Histori</span>
+            <h3>Histori Transaksi Bahan Ajar</h3>
+            <p>Daftar transaksi pemesanan bahan ajar.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="panel" id="laporan-monitoring">
+        <div class="section-heading">
+          <div>
+            <h1>Monitoring Progress DO Bahan Ajar</h1>
+          </div>
+        </div>
+        <div class="table-wrapper" style="margin-top: 18px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Nomor DO</th>
+                <th>Nama Mahasiswa</th>
+                <th>Status</th>
+                <th>Ekspedisi</th>
+                <th>Tanggal Kirim</th>
+              </tr>
+            </thead>
+            <tbody id="monitoringTable"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="laporan-rekap">
+        <div class="section-heading">
+          <div>
+            <h1>Rekap Bahan Ajar</h1>
+          </div>
+        </div>
+        <div class="table-wrapper" style="margin-top: 18px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Kode Barang</th>
+                <th>Nama Barang</th>
+                <th>Jenis</th>
+                <th>Edisi</th>
+                <th>Stok</th>
+              </tr>
+            </thead>
+            <tbody id="recapTable"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="histori-transaksi">
+        <div class="section-heading">
+          <div>
+            <h1>Histori Transaksi Bahan Ajar</h1>
+          </div>
+        </div>
+        <div class="table-wrapper" style="margin-top: 18px;">
+          <table>
+            <thead>
+              <tr>
+                <th>ID Transaksi</th>
+                <th>Nomor DO</th>
+                <th>Nama Mahasiswa</th>
+                <th>Total</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="historyTable"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

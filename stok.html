@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informasi Stok Bahan Ajar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="stok">
+  <div class="page-shell">
+    <aside class="sidebar">
+      <div>
+        <span class="brand-chip">SITTA UT</span>
+        <h2>Informasi Stok</h2>
+      </div>
+
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="tracking.html">Tracking Pengiriman</a>
+        <a href="stok.html" class="active">Informasi Bahan Ajar</a>
+      </nav>
+
+    </aside>
+
+    <main class="main-content">
+      <section class="hero-banner">
+        <div class="content-header">
+          <span class="page-chip">Halaman Stok</span>
+          <h1>Informasi Stok Bahan Ajar</h1>
+        </div>
+        <div class="header-actions">
+          <a href="dashboard.html" class="btn btn-secondary">Kembali ke Dashboard</a>
+        </div>
+      </section>
+
+      <section class="stock-grid">
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <h1>Daftar Stok</h1>
+            </div>
+          </div>
+
+          <div class="table-wrapper" style="margin-top: 18px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Bahan Ajar</th>
+                  <th>Kode Lokasi</th>
+                  <th>Jenis</th>
+                  <th>Edisi</th>
+                  <th>Stok</th>
+                </tr>
+              </thead>
+              <tbody id="stockTable"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <h1>Tambah Stok Baru</h1>
+            </div>
+          </div>
+
+          <form id="stockForm" class="form-grid" style="margin-top: 18px;">
+            <div class="field-group">
+              <label for="kodeLokasi">Kode Lokasi</label>
+              <input type="text" id="kodeLokasi" placeholder="Contoh: 0JKT02" required>
+            </div>
+            <div class="field-group">
+              <label for="kodeBarang">Kode Barang</label>
+              <input type="text" id="kodeBarang" placeholder="Contoh: EKMA4111" required>
+            </div>
+            <div class="field-group">
+              <label for="namaBarang">Nama Barang</label>
+              <input type="text" id="namaBarang" placeholder="Masukkan nama bahan ajar" required>
+            </div>
+            <div class="field-group">
+              <label for="jenisBarang">Jenis Barang</label>
+              <select id="jenisBarang" required>
+                <option value="BMP">BMP</option>
+                <option value="Modul">Modul</option>
+                <option value="Kit">Kit</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="edisi">Edisi</label>
+              <input type="text" id="edisi" placeholder="Contoh: 1" required>
+            </div>
+            <div class="field-group">
+              <label for="stok">Jumlah Stok</label>
+              <input type="number" id="stok" placeholder="Contoh: 120" min="1" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Tambah Baris Stok</button>
+          </form>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

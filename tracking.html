@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tracking Pengiriman SITTA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tracking">
+  <div class="page-shell">
+    <aside class="sidebar">
+      <div>
+        <span class="brand-chip">SITTA UT</span>
+        <h2>Tracking Pengiriman</h2>
+      </div>
+
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="tracking.html" class="active">Tracking Pengiriman</a>
+        <a href="stok.html">Informasi Bahan Ajar</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <section class="hero-banner">
+        <div class="content-header">
+          <span class="page-chip">Halaman Tracking</span>
+          <h1>Cek Progress Pengiriman</h1>
+        </div>
+        <div class="header-actions">
+          <a href="dashboard.html" class="btn btn-secondary">Kembali ke Dashboard</a>
+        </div>
+      </section>
+
+      <section class="tracking-grid">
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <h1>Form Tracking</h1>
+            </div>
+          </div>
+
+          <form id="trackingForm" class="form-grid">
+            <div class="field-group">
+              <label for="deliveryOrder">Nomor Delivery Order</label>
+              <input type="text" id="deliveryOrder" placeholder="Masukkan nomor DO, contoh 2023001234" required>
+            </div>
+            <div class="actions-row">
+              <button type="submit" class="btn btn-primary">Cari</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="panel">
+          <div class="section-heading">
+            <div>
+              <h1>Petunjuk</h1>
+            </div>
+          </div>
+          <ul class="timeline-list" style="margin-top: 18px;">
+            <li>Masukkan nomor DO lalu tekan tombol `Cari`.</li>
+            <li>Jika data ditemukan, hasil tracking akan tampil lengkap.</li>
+            <li>Jika data tidak ditemukan, halaman menampilkan empty state.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="trackingResult" class="panel">
+        <div class="empty-state">
+          <h3>Belum ada hasil tracking</h3>
+          <p>Masukkan nomor Delivery Order untuk melihat progress pengiriman bahan ajar.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
